@@ -38,6 +38,8 @@ h1{
   color: black;
 }
 nav{
+  display: inline-block;
+  width: 80%;
   font-variant: small-caps;
   font-family: "sans-serif",segoe UI, Times New Roman;
   font-size: 150%;
