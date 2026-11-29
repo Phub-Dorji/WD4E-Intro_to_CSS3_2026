@@ -1,15 +1,33 @@
+main {
+  min-height: 90px;
+}
+nav a{
+  text-decoration: none;
+  background-color: purple;
+}
+ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
 body{
   background-color: lightblue;
   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, Times New Roman;
   font-size: 120%;
 }
 li{
+  list-style-type: none;
   display: inline-block;
   width: 27%;
   text-align: center;
   height: 100px;
   background: green;
   line-height: 100px;
+  .current{
+    text-transform:uppercase;
+    background-color: lightgray;
+    border-bottom: 2px solid black;
+  }
 }
 header{
   background-color: lightgray;
