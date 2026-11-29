@@ -3,7 +3,7 @@ main {
 }
 nav a{
   text-decoration: none;
-  background-color: green;
+  background-color: yellow;
 }
 ul {
   display: flex;
