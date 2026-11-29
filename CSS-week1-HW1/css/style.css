@@ -37,6 +37,9 @@ header{
 h1{
   color: black;
 }
+nav img{
+  width: 10%;
+}
 nav{
   display: inline-block;
   width: 80%;
